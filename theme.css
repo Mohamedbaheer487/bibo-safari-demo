@@ -1,0 +1,8 @@
+:root{--bg:#f6efe4;--fg:#2a1d12;--muted:#7d6a57;--card:#fffaf2;--line:#e9dcc7;--soft:#f1e3cc;--acc:#d9622b;--acc-ink:#fff;--acc2:#d9622b;--navbg:rgba(246,239,228,.88);
+--hf:'Big Shoulders Display',Impact,sans-serif;--bf:'Work Sans',system-ui,sans-serif;--hw:900;--ls:0;--h1:clamp(62px,9.6vw,160px);--h2:clamp(44px,6vw,92px);--mr:14px;--cr:14px;--cr2:20px;--br:999px;--lr:12px;
+--sbg:#2a1d12;--sfg:#f6c48a;--bkbg:#2a1d12;--bkfg:#f6efe4;--bkmut:#c9b49b;--fmbg:#f6efe4;--hshade:linear-gradient(180deg,rgba(40,20,5,.5),rgba(40,20,5,.12) 45%,rgba(40,20,5,.9))}
+h1,h2{line-height:.86;text-transform:uppercase}h1 em,h2 em{font-style:normal;color:#d9622b}.hero-full h1 em{color:#f6c48a}.hero-full .kick{color:#f6c48a}.kick{color:#b44f1f;letter-spacing:.18em;font-weight:700}
+.strip div{font-family:'Big Shoulders Display',sans-serif;font-size:40px;font-weight:900;text-transform:uppercase}.strip i{color:#d9622b;opacity:1}.card{border-radius:14px;overflow:hidden}.ci{height:330px}.cb h3{font-family:'Big Shoulders Display',sans-serif;font-size:32px;text-transform:uppercase}
+.reels{--rc:2;max-width:720px}.book h2 em{color:#f6c48a}.pts i{background:#2a1d12;color:#f6c48a}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700;letter-spacing:0;text-transform:none}html[lang=ar] h1 em,html[lang=ar] h2 em{font-style:normal}
+.rl .snd{display:none}
